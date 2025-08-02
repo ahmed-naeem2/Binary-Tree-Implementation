@@ -1,0 +1,7 @@
+C:\Users\Pc\source\repos\BinaryTree Impelemention\obj\Debug\BinaryTree Impelemention.csproj.AssemblyReference.cache
+C:\Users\Pc\source\repos\BinaryTree Impelemention\obj\Debug\BinaryTree Impelemention.csproj.CoreCompileInputs.cache
+C:\Users\Pc\source\repos\BinaryTree Impelemention\bin\Debug\BinaryTree Impelemention.exe.config
+C:\Users\Pc\source\repos\BinaryTree Impelemention\bin\Debug\BinaryTree Impelemention.exe
+C:\Users\Pc\source\repos\BinaryTree Impelemention\bin\Debug\BinaryTree Impelemention.pdb
+C:\Users\Pc\source\repos\BinaryTree Impelemention\obj\Debug\BinaryTree Impelemention.exe
+C:\Users\Pc\source\repos\BinaryTree Impelemention\obj\Debug\BinaryTree Impelemention.pdb
